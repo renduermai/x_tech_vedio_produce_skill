@@ -1,0 +1,11 @@
+node_modules/
+__pycache__/
+*.pyc
+.remotion/
+.agent-video-cache/
+.env
+.env.*
+*.pem
+*.key
+*.log
+.DS_Store

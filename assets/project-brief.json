@@ -1,0 +1,42 @@
+{
+  "version": "v2",
+  "repositoryUrl": "",
+  "localProjectPath": "",
+  "inputMode": "template | reference | hybrid",
+  "referenceVideoPath": "",
+  "template": "dark-agent-terminal",
+  "primaryLanguage": "zh-CN",
+  "languages": ["zh-CN", "en-US"],
+  "includeAudio": false,
+  "preview": {
+    "seconds": 8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "includeGif": true
+  },
+  "requestedOutputs": {
+    "zh": {
+      "verticalPreview": false,
+      "verticalPreviewGif": false,
+      "mainHorizontal": false,
+      "mainVertical": false
+    },
+    "en": {
+      "horizontalPreview": false,
+      "horizontalPreviewGif": false,
+      "mainHorizontal": false,
+      "mainVertical": false
+    }
+  },
+  "needsEnglish": null,
+  "previewApproved": false,
+  "translationTableApproved": false,
+  "outputs": {
+    "mainSeconds": 85,
+    "verticalSeconds": 60,
+    "codec": "h264"
+  },
+  "dataPolicy": "Use verified project data where available; label all simulated content.",
+  "projectWriteRoot": "demo-video"
+}

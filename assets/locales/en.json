@@ -1,0 +1,16 @@
+{
+  "productTitle": "ANTIFRAGILE NAVIGATOR",
+  "productSubtitle": "Antifragile Scenario System",
+  "tagline": "Seek Uncertainty Worth Taking",
+  "previewBadge": "VISUAL PROTOTYPE",
+  "simulationNotice": "Demo Case · Simulated Data · Not Investment Advice",
+  "stages": {
+    "observe": "Observe World",
+    "history": "Understand History",
+    "model": "Build Futures",
+    "verify": "Verify Facts",
+    "price": "Calculate Payoff",
+    "review": "Review Failure",
+    "track": "Keep Tracking"
+  }
+}

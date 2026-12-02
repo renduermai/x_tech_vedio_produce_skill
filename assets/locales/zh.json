@@ -1,0 +1,16 @@
+{
+  "productTitle": "ANTIFRAGILE NAVIGATOR",
+  "productSubtitle": "反脆弱事件推演系统",
+  "tagline": "寻找值得承担的不确定性",
+  "previewBadge": "视觉原型",
+  "simulationNotice": "案例演示 · 模拟数据 · 非投资建议",
+  "stages": {
+    "observe": "观察世界",
+    "history": "理解历史",
+    "model": "推演未来",
+    "verify": "验证事实",
+    "price": "计算赔率",
+    "review": "审查失败",
+    "track": "持续追踪"
+  }
+}
